@@ -48,4 +48,7 @@ A window opens where you choose an image. The original is then shown next to fou
 
 ## License
 
-The code is released under the [MIT License](LICENSE). The licence does not cover the example photos, which belong to their respective owners. Cat photo: Alley Cat Allies.
+The code is released under the [MIT License](LICENSE). 
+The license does not cover the example photos, which belong to their respective owners.
+
+The projects were made for the lesson ΕΥ631 (Ψηφιακή Επεξεργασία Εικόνας) - University of Thessaly, Dept. of Computer Science & Telecommunications (https://dit.uth.gr/)
